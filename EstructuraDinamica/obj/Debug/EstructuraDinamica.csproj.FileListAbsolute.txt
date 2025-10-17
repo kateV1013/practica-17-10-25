@@ -1,0 +1,11 @@
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\bin\Debug\EstructuraDinamica.exe.config
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\bin\Debug\EstructuraDinamica.exe
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\bin\Debug\EstructuraDinamica.pdb
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\obj\Debug\EstructuraDinamica.csproj.AssemblyReference.cache
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\obj\Debug\EstructuraDinamica.Form1.resources
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\obj\Debug\EstructuraDinamica.Properties.Resources.resources
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\obj\Debug\EstructuraDinamica.csproj.GenerateResource.cache
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\obj\Debug\EstructuraDinamica.csproj.CoreCompileInputs.cache
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\obj\Debug\EstructuraDinamica.exe
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\obj\Debug\EstructuraDinamica.pdb
+C:\Users\Equipo\Documents\Practica Estructura\EstructuraDinamica\EstructuraDinamica\obj\Debug\EstructuraDinamica.exe.config
